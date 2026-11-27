@@ -1,12 +1,12 @@
 # 🌐 CONECT@ — Sistema de Gestão de Chamados (NOC)
 
-Sistema web full-stack desenvolvido para centralizar, automatizar e otimizar o fluxo de abertura, acompanhamento, relatório e gestão de incidentes de infraestrutura e links de rede no **Centro de Operações de Rede (NOC)** da Divisão de Redes do **Ministério Público do Estado do Pará (M.P.P.A.)**[cite: 1, 4].
+Sistema web full-stack desenvolvido para centralizar, automatizar e otimizar o fluxo de abertura, acompanhamento, relatório e gestão de incidentes de infraestrutura e links de rede.
 
 ---
 
 ## 📋 Sobre o Projeto
 
-O **CONECT@** substitui controles manuais e dispersos por uma plataforma integrada com banco de dados relacional, permitindo à equipe técnica registrar ocorrências com agilidade, vincular provedores e localidades afetadas, gerar textos padronizados para acionamento externo e acompanhar métricas operacionais em tempo real[cite: 1, 4].
+O **CONECT@** substitui controles manuais e dispersos por uma plataforma integrada com banco de dados relacional, permitindo à equipe técnica registrar ocorrências com agilidade, vincular provedores e localidades afetadas, gerar textos padronizados para acionamento externo e acompanhar métricas operacionais em tempo real.
 
 ---
 
@@ -40,6 +40,3 @@ O **CONECT@** substitui controles manuais e dispersos por uma plataforma integra
 ### Banco de Dados
 * **PostgreSQL** (`opredes`) — Persistência relacional com integridade referencial
 
-
-
-## 📂 Estrutura do Projeto
